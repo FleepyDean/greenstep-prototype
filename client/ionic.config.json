@@ -1,0 +1,7 @@
+{
+  "name": "GreenStep",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue"
+}
